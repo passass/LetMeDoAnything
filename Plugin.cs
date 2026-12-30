@@ -18,7 +18,7 @@ namespace LetMeDoAnything
             new PlateSlotPatch().Enable();
             new IgnoreRightClickRequirements().Enable();
 
-            if (ClassUtils.NamespaceExists("Fika.Core"))
+            if (ClassUtils.IsPluginLoaded("com.fika.core"))
             {
                 new ItemAddedPatch().Enable();
                 new ItemRemovedPatch().Enable();
